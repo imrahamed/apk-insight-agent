@@ -1,0 +1,45 @@
+.report-viewer {
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    animation: slideUp 0.5s ease-out;
+}
+
+.report-header {
+    background: #4a90e2;
+    color: white;
+    padding: 15px 20px;
+}
+
+.report-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.report-content {
+    padding: 20px;
+    background: #f8f9fa;
+    overflow-x: auto;
+}
+
+.report-content pre {
+    white-space: pre-wrap;
+    font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
